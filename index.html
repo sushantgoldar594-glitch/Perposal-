@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💞</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1d1d1d, #3a3a3a);
+      color: #fff;
+      text-align: center;
+    }
+
+    .box {
+      width: 90%;
+      max-width: 520px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+      animation: fade 0.8s ease;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .corner {
+      font-size: 13px;
+      opacity: 0.8;
+    }
+
+    button {
+      padding: 12px 26px;
+      border-radi kius: 30px;
+      border: none;
+      background: #ff5f8d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ff3f78;
+    }
+
+    @keyframes fade {
+      from {opacity: 0; transform: scale(0.92);}
+      to {opacity: 1; transform: scale(1);}
+    }
+  </style>
+</head>
+<body>
+
+<div class="box" id="page">
+  <h2>💬 Suno…</h2>
+  <p>Mujhe tumse kuch kehna hai.</p>
+  <div class="corner">👀 Upar kone mein dekho</div><br>
+  <button onclick="next()">Next ➜</button>
+</div>
+
+<script>
+  let step = 1;
+
+  function next() {
+    const page = document.getElementById("page");
+
+    if (step === 1) {
+      page.innerHTML = `
+        <h2>🙈 Woh…</h2>
+        <p>Mujhe kehna tha ki…</p>
+        <div class="corner">👇 Niche corner par dekho</div><br>
+        <button onclick="next()">Next ➜</button>
+      `;
+    }
+
+    else if (step === 2) {
+      page.innerHTML = `
+        <h2>❤️ Dil Ki Baat</h2>
+        <p>
+          Main tumse yeh kehna chahta hoon…<br><br>
+          Tumhare saath main saari zindagi rehna chahta hoon.<br><br>
+          Kya tum mere iss khwab ko sach karne mein<br>
+          mera saath dogi? 💫
+        </p>
+        <button onclick="next()">Next ➜</button>
+      `;
+    }
+
+    else if (step === 3) {
+      page.innerHTML = `
+        <h2>💞 Sachai</h2>
+        <p>
+          Mujhe tumse yeh baat bahut din se kehni thi,<br>
+          par samajh nahi aaya kaise kahu…<br><br>
+
+          Main perfect nahi hoon,<br>
+          par tumhari care karna jaanta hoon.<br><br>
+
+          Agar tum chaho,<br>
+          toh main woh banda banna chahta hoon<br>
+          jo hamesha tumhare saath khada ho.<br><br>
+
+          <strong>
+            Toh kya tum mera yeh proposal accept karogi?
+          </strong><br><br>
+
+          I love you meri pyari wife 💞<br>
+          <strong>( Sita 🖤 )</strong>
+        </p>
+        <button onclick="final()">💍 Forever</button>
+      `;
+    }
+
+    step++;
+  }
+
+  function final() {
+    document.getElementById("page").innerHTML = `
+      <h2>✨ Thank You ✨</h2>
+      <p>
+        Tum meri zindagi ka sabse khoobsurat hissa ho.<br>
+        Aaj, kal aur hamesha… sirf tum. 🖤💞
+      </p>
+    `;
+  }
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💞</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1d1d1d, #3a3a3a);
+      color: #fff;
+      text-align: center;
+    }
+
+    .box {
+      width: 90%;
+      max-width: 520px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+      animation: fade 0.8s ease;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .corner {
+      font-size: 13px;
+      opacity: 0.8;
+    }
+
+    button {
+      padding: 12px 26px;
+      border-radius: 30px;
+      border: none;
+      background: #ff5f8d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ff3f78;
+    }
+
+    @keyframes fade {
+      from {opacity: 0; transform: scale(0.92);}
+      to {opacity: 1; transform: scale(1);}
+    }
+  </style>
+</head>
+<body>
+
+<div class="box" id="page">
+  <h2>💬 Suno…</h2>
+  <p>Mujhe tumse kuch kehna hai.</p>
+  <div class="corner">👀 Upar kone mein dekho</div><br>
+  <button onclick="next()">Next ➜</button>
+</div>
+
+<script>
+  let step = 1;
+
+  function next() {
+    const page = document.getElementById("page");
+
+    if (step === 1) {
+      page.innerHTML = `
+        <h2>🙈 Woh…</h2>
+        <p>Mujhe kehna tha ki…</p>
+        <div class="corner">👇 Niche corner par dekho</div><br>
+        <button onclick="next()">Next ➜</button>
+      `;
+    }
+
+    else if (step === 2) {
+      page.innerHTML = `
+        <h2>❤️ Dil Ki Baat</h2>
+        <p>
+          Main tumse yeh kehna chahta hoon…<br><br>
+          Tumhare saath main saari zindagi rehna chahta hoon.<br><br>
+          Kya tum mere iss khwab ko sach karne mein<br>
+          mera saath dogi? 💫
+        </p>
+        <button onclick="next()">Next ➜</button>
+      `;
+    }
+
+    else if (step === 3) {
+      page.innerHTML = `
+        <h2>💞 Sachai</h2>
+        <p>
+          Mujhe tumse yeh baat bahut din se kehni thi,<br>
+          par samajh nahi aaya kaise kahu…<br><br>
+
+          Main perfect nahi hoon,<br>
+          par tumhari care karna jaanta hoon.<br><br>
+
+          Agar tum chaho,<br>
+          toh main woh banda banna chahta hoon<br>
+          jo hamesha tumhare saath khada ho.<br><br>
+
+          <strong>
+            Toh kya tum mera yeh proposal accept karogi?
+          </strong><br><br>
+
+          I love you meri pyari wife 💞<br>
+          <strong>( Sita 🖤 )</strong>
+        </p>
+        <button onclick="final()">💍 Forever</button>
+      `;
+    }
+
+    step++;
+  }
+
+  function final() {
+    document.getElementById("page").innerHTML = `
+      <h2>✨ Thank You ✨</h2>
+      <p>
+        Tum meri zindagi ka sabse khoobsurat hissa ho.<br>
+        Aaj, kal aur hamesha… sirf tum. 🖤💞
+      </p>
+    `;
+  }
+</script>
+
+</body> </html>
